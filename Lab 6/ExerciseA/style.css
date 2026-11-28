@@ -1,0 +1,126 @@
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Container to match the box layout in the picture */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: white;
+  border: 1px solid #ccc;
+}
+
+/* Header styling */
+header {
+  background-color: #1f4e79; /* Dark blue from image */
+  color: white;
+  padding: 10px 20px;
+}
+header h2 {
+  margin: 0;
+}
+header p {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+}
+
+/* Section styling with borders */
+section {
+  padding: 15px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Player input section */
+.player-section label {
+  margin-right: 10px;
+}
+.player-section input {
+  padding: 5px;
+  width: 200px;
+  margin-right: 10px;
+}
+
+/* Buttons */
+button {
+  padding: 8px 15px;
+  background-color: #2b7a9e;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #1f4e79;
+}
+
+/* Game Section (Flexbox for images) */
+.game-section {
+  text-align: center;
+}
+.buttons {
+  margin-bottom: 20px;
+}
+.images {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.img-box p {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+.images img {
+  width: 120px;
+  height: 120px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background-color: #eee;
+}
+.vs {
+  font-size: 24px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Result Section */
+.result-section {
+  min-height: 40px;
+}
+#result {
+  font-weight: bold;
+}
+.scoreboard {
+  font-size: 14px;
+}
+
+/* History Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th {
+  background-color: #1f4e79;
+  color: white;
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #1f4e79;
+}
+td {
+  padding: 8px;
+  border: 1px solid #ddd;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 12px;
+  color: #777;
+}
