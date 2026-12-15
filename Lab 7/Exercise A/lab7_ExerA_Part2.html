@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoKampus Volunteer Day</title>
+  <!-- External CSS link -->
+  <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+
+  <!-- Fixed vertical side navigation -->
+  <nav class="sidenav" aria-label="Section Navigation">
+    <a href="#banner-sec">Home</a>
+    <a href="#gallery-sec">Gallery</a>
+    <a href="#register-sec">Registration</a>
+    <a href="#faq-sec">FAQ</a>
+  </nav>
+
+  <!-- Main content area offset from the fixed side navigation -->
+  <main class="main-content">
+    <!-- Banner section -->
+    <div id="banner-sec" class="banner">
+      <img src="banner.jpg" alt="Students cleaning the beach">
+      <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </div>
+
+    <!-- Automatic slideshow section -->
+    <section id="gallery-sec" class="section">
+      <h2>Event Gallery</h2>
+      <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+      <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+      <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+    </section>
+
+    <!-- Volunteer progress bar and controls section -->
+    <section id="register-sec" class="section">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar">0%</div>
+      </div>
+      <button type="button" id="join">Join as Volunteer</button>
+      <button type="button" id="reset">Reset</button>
+      <p id="full-msg" class="full-msg"></p>
+    </section>
+
+    <!-- Collapsible FAQ section with three independent questions -->
+    <section id="faq-sec" class="section">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible">Who can join?</button>
+      <div class="content"><p>All UMT students are welcome.</p></div>
+
+      <button type="button" class="collapsible">What should I bring on the event day?</button>
+      <div class="content"><p>Please wear comfortable sportswear, closed-toe shoes, and bring a reusable water bottle.</p></div>
+
+      <button type="button" class="collapsible">Will volunteers receive e-certificates?</button>
+      <div class="content"><p>Yes, all registered participants who complete the activity will receive an e-certificate.</p></div>
+    </section>
+  </main>
+
+  <!-- External JavaScript link -->
+  <script src="lab7_ExerA.js"></script>
+</body>
+</html>
