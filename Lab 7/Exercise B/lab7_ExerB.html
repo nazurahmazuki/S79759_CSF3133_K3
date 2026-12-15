@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+  <!-- Fixed vertical side navigation bar -->
+  <nav class="sidenav" aria-label="Club Sections">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main content container offset to prevent overlap with fixed side nav -->
+  <main class="content-wrap">
+    <!-- Full-width banner with centered semi-transparent overlay -->
+    <header class="hero-banner">
+      <img src="banner.jpg" alt="Students exercising together at campus fitness session">
+      <div class="hero-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Stronger bodies, sharper minds, healthier campus life.</p>
+      </div>
+    </header>
+
+    <!-- About section -->
+    <section id="about" class="card-section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is a student-led fitness and wellness community welcoming beginners and regular
+        exercisers alike. We host weekly group workouts, mobility sessions, and endurance challenges
+        designed around busy student schedules.
+      </p>
+    </section>
+
+    <!-- Coach profile card section -->
+    <section id="coach" class="card-section">
+      <h2>Meet Your Coach</h2>
+      <article class="profile-card">
+        <img src="profile.jpg" alt="Portrait of Coach Daniel Hakim" class="profile-avatar">
+        <h3>Nazurah Mazuki</h3>
+        <p class="role">Head Strength &amp; Conditioning Coach</p>
+        <p class="bio">
+          Certified fitness trainer with 6 years of experience coaching university athletes and
+          first-time gym members in safe, progressive training.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+        <button type="button" id="contact-coach-btn" class="btn-primary">Contact</button>
+        <p id="contact-info" class="contact-info" aria-live="polite"></p>
+      </article>
+    </section>
+
+    <!-- Membership sign-up form placed over a background image -->
+    <section id="join" class="card-section">
+      <h2>Join KampusFit</h2>
+
+      <!-- Form completion progress bar -->
+      <div class="progress-wrapper">
+        <div class="progress-track">
+          <div id="form-progress-bar" class="progress-fill">0%</div>
+        </div>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </div>
+
+      <!-- Sign-up form over background image -->
+      <div class="form-bg">
+        <form id="membership-form" class="signup-form">
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="fullName" class="track-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" class="track-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="track-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="activity">Preferred Activity</label>
+            <select id="activity" name="activity" class="track-field" required>
+              <option value="">-- Select an activity --</option>
+              <option value="hiit">HIIT &amp; Cardio</option>
+              <option value="strength">Strength Training</option>
+              <option value="yoga">Yoga &amp; Mobility</option>
+              <option value="running">Campus Running Club</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-primary">Submit Membership</button>
+          <p id="submit-feedback" class="submit-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
