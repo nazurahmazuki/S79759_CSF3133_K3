@@ -1,0 +1,291 @@
+/* Smooth scrolling for side navigation links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Basic page styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+}
+
+/* 3. Side Navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 190px;
+  height: 100%;
+  background-color: #E97783;
+  color: white;
+  padding: 20px 15px;
+  box-sizing: border-box;
+}
+
+.sidenav h2 {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 10px;
+}
+
+.sidenav a {
+  display: block;
+  color: #e6eef5;
+  text-decoration: none;
+  padding: 10px 8px;
+  margin-bottom: 6px;
+  border-radius: 5px;
+}
+
+.sidenav a:hover {
+  background-color: #2f587c;
+  color: #fff;
+}
+
+/* Shift main content to the right of sidebar */
+.main-content {
+  margin-left: 190px;
+  padding: 20px;
+}
+
+/* Reusable card box for sections */
+.box {
+  background-color: white;
+  padding: 24px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* 1. Transparent Image Text */
+.hero-box {
+  position: relative;
+  height: 320px;
+  background-image: url("https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200");
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.overlay-text {
+  background-color: rgba(0, 0, 0, 0.55); /* Semi-transparent dark box for readability */
+  color: white;
+  padding: 24px 32px;
+  border-radius: 8px;
+  max-width: 80%;
+}
+
+.overlay-text h1 {
+  margin: 0 0 10px 0;
+  font-size: 28px;
+}
+
+.overlay-text p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* 4. Automatic Slideshow */
+.slideshow-container {
+  text-align: center;
+}
+
+.slideshow-container img {
+  width: 100%;
+  max-height: 340px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#slide-caption {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #1f3a52;
+}
+
+/* 6. Progress Bar */
+.progress-bg {
+  width: 100%;
+  background-color: #e0e6ed;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 14px 0;
+}
+
+.progress-fill {
+  width: 70%;
+  background-color: #2a9d8f;
+  color: white;
+  text-align: center;
+  padding: 8px 0;
+  font-weight: bold;
+  transition: width 0.4s ease;
+}
+
+/* Buttons */
+.btn {
+  background-color: #1f3a52;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background-color: #2f587c;
+}
+
+/* 7. Collapsible Section */
+.collapsible-btn {
+  width: 100%;
+  text-align: left;
+  background-color: #e8eef5;
+  color: #1f3a52;
+  border: 1px solid #c7d5e4;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.collapsible-btn:hover {
+  background-color: #d9e4f0;
+}
+
+.collapsible-panel {
+  display: none; /* Hidden by default */
+  padding: 14px 16px;
+  border: 1px solid #e0e6ed;
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  background-color: #fafbfd;
+}
+
+/* 2. Form on Image */
+.form-bg-box {
+  background-image: url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200");
+  background-size: cover;
+  background-position: center;
+  padding: 40px 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.signup-form {
+  background-color: rgba(255, 255, 255, 0.94);
+  padding: 24px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.signup-form h2 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+.signup-form label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.signup-form input {
+  width: 100%;
+  padding: 9px;
+  margin-bottom: 12px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+#form-msg {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #2a9d8f;
+}
+
+/* 5. Profile Card */
+.profile-card {
+  width: 340px;
+  margin: 0 auto;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #fcfdfe;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.role {
+  color: #555;
+  font-size: 14px;
+  margin: 4px 0 10px;
+}
+
+.bio {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.social-links a {
+  display: inline-block;
+  margin: 8px 6px 0;
+  color: #1f3a52;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design for smaller screens (phones/tablets) */
+@media (max-width: 768px) {
+  .sidenav {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding: 12px;
+  }
+
+  .sidenav a {
+    display: inline-block;
+    margin-right: 6px;
+    padding: 6px 10px;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: 12px;
+  }
+
+  .overlay-text h1 {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andalusia - Travel Blog</title>
+  <!-- External CSS file -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- 3. Side Navigation -->
+  <nav class="sidenav">
+    <h2>Andalusia</h2>
+    <a href="#home">Home</a>
+    <a href="#slideshow">Gallery</a>
+    <a href="#progress-section">Goals</a>
+    <a href="#faq-section">FAQs</a>
+    <a href="#signup-section">Join Us</a>
+    <a href="#profile-section">Author</a>
+  </nav>
+
+  <!-- Main Content Area -->
+  <div class="main-content">
+
+    <!-- 1. Transparent Image Text (Hero Section) -->
+    <header id="home" class="hero-box">
+      <div class="overlay-text">
+        <h1>Explore the World, One Trip at a Time</h1>
+        <p>Simple guides, honest budgets, and peaceful places.</p>
+      </div>
+    </header>
+
+    <!-- 4. Automatic Slideshow -->
+    <section id="slideshow" class="box">
+      <h2>Featured Destinations</h2>
+      <div class="slideshow-container">
+        <img id="slide-img" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900" alt="Beach view">
+        <p id="slide-caption">Sunny Coastlines &amp; Calm Waters</p>
+      </div>
+    </section>
+
+    <!-- 6. Progress Bar -->
+    <section id="progress-section" class="box">
+      <h2>2026 Travel Bucket List Progress</h2>
+      <p>Completed 7 out of 10 planned trips:</p>
+      <div class="progress-bg">
+        <div id="progress-bar" class="progress-fill">0%</div>
+      </div>
+      <button type="button" class="btn" onclick="updateProgress()">Add +10% Progress</button>
+    </section>
+
+    <!-- 7. Collapsible Section -->
+    <section id="faq-section" class="box">
+      <h2>Travel Tips &amp; FAQ</h2>
+      <button type="button" class="collapsible-btn" onclick="toggleFaq()">Click to Show / Hide Packing Tip</button>
+      <div id="faq-content" class="collapsible-panel">
+        <p>Pack light with versatile clothing, keep digital + printed copies of important documents, and always carry a small power bank.</p>
+      </div>
+    </section>
+
+    <!-- 2. Form on Image -->
+    <section id="signup-section" class="form-bg-box">
+      <form class="signup-form" onsubmit="handleSignup(event)">
+        <h2>Sign Up for Trip Updates</h2>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+
+        <button type="submit" class="btn">Sign Up</button>
+        <p id="form-msg"></p>
+      </form>
+    </section>
+
+    <!-- 5. Profile Card -->
+    <section id="profile-section" class="box">
+      <h2>About the Writer</h2>
+      <div class="profile-card">
+        <img src="profile.jpg" alt="Profile picture" class="profile-img">
+        <h3>Nazurah Mazuki</h3>
+        <p class="role">Weekend Traveler &amp; Photographer</p>
+        <p class="bio">Sharing budget-friendly weekend getaways and cozy cafes across Southeast Asia.</p>
+        <div class="social-links">
+          <a href="https://instagram.com/nazurahmazuki" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://youtube.com" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://twitter.com" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- External JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
